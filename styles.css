@@ -1144,14 +1144,5 @@ body::before {
   pointer-events: none;
 }
 
-/* ---------- Juego de la garra (verificación) ---------- */
-.claw-wrap { border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 16px; background: rgba(255,255,255,.03); text-align: center; }
-.claw-wrap canvas { display: block; width: 100%; max-width: 420px; margin: 0 auto; height: auto; aspect-ratio: 320 / 200; border-radius: 12px; border: 3px solid #3a2a32; box-shadow: 0 8px 24px rgba(0,0,0,.45), inset 0 0 0 1px rgba(255,255,255,.08); cursor: pointer; touch-action: manipulation; outline-offset: 4px; }
-.claw-title { font-size: .85rem; color: #D8D0D8; margin-bottom: 12px; }
-.claw-controls { display: flex; gap: 10px; justify-content: center; align-items: center; margin-top: 14px; }
-.claw-controls button { background: rgba(255,255,255,.08); color: #F3EFEA; border: 1px solid rgba(255,255,255,.15); border-radius: 999px; min-width: 44px; height: 44px; padding: 0 16px; font-size: .9rem; }
-.claw-controls button:hover { background: rgba(196,80,107,.35); }
-.claw-controls .claw-drop { background: #8B263E; font-weight: 600; }
-.claw-msg { font-size: .8rem; color: #A098A8; margin-top: 10px; min-height: 1.2em; }
-.claw-ok { border-color: rgba(52,211,153,.6); }
-.claw-ok .claw-msg { color: #34d399; }
+/* Contenedor del captcha de la garra */
+.claw-host { display: flex; justify-content: center; }
