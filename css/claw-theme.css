@@ -1,0 +1,27 @@
+/* Tema rosa/vino para el captcha de la garra (combina con el sitio) */
+.claw-host .clawcap {
+  --clawcap-action: #C4506B;
+  --cc-ink: #3b0f1c;
+  --cc-muted: #7d3d51;
+  --cc-fill: #f7d6df;
+  --cc-fill-2: #eebfcc;
+  --cc-accent: #8B263E;
+  --cc-line: #8b263e22;
+  background: linear-gradient(160deg, #f6c3d0 0%, #e08ca4 52%, #b9566f 100%);
+  box-shadow: 0 0 0 1px rgba(255,255,255,.35) inset, 0 30px 70px -30px rgba(139,38,62,.75);
+}
+.claw-host .clawcap-glass { background: linear-gradient(#fff6f8 0%, #fbe1e8 100%); }
+.claw-host .clawcap-panel { background: linear-gradient(#fff3f6 0%, #f7d6df 100%); }
+.claw-host .cc-rail { background: #e3a9b8; }
+.claw-host .cc-trolley { background: linear-gradient(#fbe1e8 0%, #d68ea2 100%); }
+.claw-host .cc-tray-mouth {
+  background:
+    radial-gradient(130% 100% at 50% 0, #ffffff14, #0000 42%),
+    radial-gradient(85% 90% at 50% 78%, #0000008c, #0000 75%),
+    linear-gradient(#5a2433 0%, #3a1421 48%, #260c16 100%);
+}
+.claw-host .cc-tray-door, .claw-host .cc-tray-skin { background: linear-gradient(#fff4f7 0%, #f3cbd6 100%); }
+.claw-host .cc-joy-ball { background: radial-gradient(circle at 33% 26%, #ffd0db, #C4506B 52%, #8B263E 100%); }
+.claw-host .cc-action { box-shadow: 0 0 0 5px var(--cc-fill), 0 0 0 5.5px #8b263e33, 0 5px 10px -2px #8b263e80, inset 0 2px 3px #ffffff73, inset 0 -4px 7px #6a1a2d66; }
+.claw-host .clawcap-steps li.is-active .clawcap-step-n, .claw-host .clawcap-info-n { background: #8B263E; }
+.claw-host .clawcap-hint { color: #7d3d51; }
