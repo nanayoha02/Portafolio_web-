@@ -49,7 +49,7 @@
         'Plataforma colaborativa basada en la economía circular que permite compartir u optimizar el uso de activos ociosos para reducir el desperdicio.',
       stack: ['JavaScript', 'Node.js', 'HTML/CSS', 'Base de Datos'],
       demo: '',
-      codigo: 'https://github.com/yohana/sharehub',
+      codigo: 'https://github.com/nanayoha02/sharehub',
       imagen: '',
     },
     {
@@ -60,7 +60,7 @@
         'Carta digital e interactiva para restaurantes, diseñada para optimizar la experiencia de navegación del cliente desde dispositivos móviles.',
       stack: ['HTML5', 'CSS3', 'JavaScript', 'UI/UX Design'],
       demo: '',
-      codigo: 'https://github.com/yohana/virtual-menu',
+      codigo: 'https://github.com/nanayoha02/virtual-menu',
       imagen: '',
     },
     {
@@ -71,7 +71,7 @@
         'API REST para la gestión de datos internos, optimización de consultas y automatización de procesos en tiempo real.',
       stack: ['Python', 'PostgreSQL', 'REST API', 'Git'],
       demo: '',
-      codigo: 'https://github.com/yohana/automation-api',
+      codigo: 'https://github.com/nanayoha02/automation-api',
       imagen: '',
     },
   ];
@@ -772,6 +772,13 @@
         if (!ok) valid = false;
       });
 
+      if (valid && window.clawCaptcha && !window.clawCaptcha.verified) {
+        formFeedback.textContent = 'Atrapa un premio con la garra para verificar que eres humano.';
+        formFeedback.classList.remove('text-emerald-400', 'hidden');
+        formFeedback.classList.add('text-red-400');
+        return;
+      }
+
       if (valid) {
         const btn = contactForm.querySelector('button[type="submit"]');
         if (btn) btn.disabled = true;
@@ -789,7 +796,7 @@
         formFeedback.classList.toggle('text-emerald-400', ok);
         formFeedback.classList.toggle('text-red-400', !ok);
         formFeedback.classList.remove('hidden');
-        if (ok) contactForm.reset();
+        if (ok) { contactForm.reset(); if (window.clawCaptcha) window.clawCaptcha.reset(); }
         setTimeout(() => formFeedback.classList.add('hidden'), 6000);
       }
     });

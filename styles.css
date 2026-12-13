@@ -1143,3 +1143,6 @@ body::before {
   background-repeat: no-repeat;
   pointer-events: none;
 }
+
+/* Contenedor del captcha de la garra */
+.claw-host { display: flex; justify-content: center; }
