@@ -33,6 +33,8 @@
   <!-- Estilos bento: Habilidades, Certificaciones y Testimonios -->
   <link rel="stylesheet" href="css/bento-secciones.css" />
   <link rel="stylesheet" href="css/claw-captcha.css" />
+  <link rel="stylesheet" href="css/claw-theme.css" />
+  <link rel="stylesheet" href="css/hero-interactivo.css" />
 
   <!-- Supabase (para cargar el CV desde el panel admin) -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -118,6 +120,15 @@
         </div>
         <div class="hero-arch">
           <img id="hero-photo" src="img/yoha_cutout.webp" alt="Yohana Franceschi, Desarrolladora de Software" onerror="this.onerror=null;this.src='img/yoha_photo.png';this.classList.add('is-photo')" />
+          <div class="hero-spot" aria-hidden="true"></div>
+        </div>
+        <div class="hero-chips" aria-hidden="true">
+          <div class="hero-chip keep" style="--x:4%;--y:50%;--d:38"><span style="--t:5.5s"><i class="fa-brands fa-js"></i> JavaScript</span></div>
+          <div class="hero-chip" style="--x:6%;--y:78%;--d:58"><span style="--t:6.5s;--dl:-2s"><i class="fa-brands fa-react"></i> React</span></div>
+          <div class="hero-chip keep" style="--x:72%;--y:46%;--d:46"><span style="--t:6s;--dl:-1s"><i class="fa-brands fa-node-js"></i> Node.js</span></div>
+          <div class="hero-chip" style="--x:70%;--y:70%;--d:66"><span style="--t:5s;--dl:-3s"><i class="fa-brands fa-python"></i> Python</span></div>
+          <div class="hero-chip" style="--x:18%;--y:64%;--d:26"><span style="--t:7s;--dl:-4s"><i class="fa-solid fa-database"></i> PostgreSQL</span></div>
+          <div class="hero-chip" style="--x:80%;--y:58%;--d:30"><span style="--t:6.2s;--dl:-.5s"><i class="fa-solid fa-bolt"></i> Supabase</span></div>
         </div>
         <div class="hero-foot">
           <p class="text-[#E6DFE8] max-w-md mx-auto leading-relaxed" style="text-shadow:0 1px 12px rgba(0,0,0,.85)">Transformando ideas en código limpio, funcional y escalable.</p>
@@ -359,6 +370,7 @@
 
   <!-- Lógica del sitio -->
   <script src="js/claw-captcha.bundle.js" defer></script>
+  <script src="js/hero-interactivo.js" defer></script>
   <script src="main.js"></script>
 </body>
 </html>
